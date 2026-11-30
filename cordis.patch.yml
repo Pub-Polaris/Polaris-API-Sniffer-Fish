@@ -1,0 +1,6 @@
+# polaris_api_sniffer 的组合包 patch：插入一行宿主插件。
+# 只插入，不覆盖其它行。
+- insert:
+    - id: polaris-api-sniffer
+      name: dsh-plugin-polaris-sniffer
+      config: {}

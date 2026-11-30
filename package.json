@@ -1,0 +1,34 @@
+{
+  "name": "dsh-plugin-polaris-sniffer",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "API 嗅探兽：探测 Unsloth Studio 的本地模型 API、模型挂载情况，以及模型库的量化/多模态/草案加速能力。",
+  "meta": {
+    "title": "API 嗅探兽",
+    "description": "问一句就知道 Unsloth Studio 的模型 API 在不在、挂了哪个模型、模型库里哪些支持多模态或草案加速；发现别的进程占卡时只报告，由 agent 降级处理。"
+  },
+  "icon": "./icon.svg",
+  "license": "MIT",
+  "exports": {
+    ".": "./index.js",
+    "./icon": "./icon.svg",
+    "./cordis.patch.yml": "./cordis.patch.yml",
+    "./locale/en.json": "./locale/en.json",
+    "./locale/zh.json": "./locale/zh.json"
+  },
+  "files": [
+    "index.js",
+    "cordis.patch.yml",
+    "icon.svg",
+    "locale/en.json",
+    "locale/zh.json",
+    "docs/DETAIL.md",
+    "README.md"
+  ],
+  "dsh": {
+    "bundle": {
+      "patch": "./cordis.patch.yml"
+    }
+  }
+}

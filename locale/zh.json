@@ -1,0 +1,7 @@
+{
+  "meta": {
+    "title": "API 嗅探兽",
+    "description": "探测 Unsloth Studio 的模型 API 与挂载状态，并按快照目录里的文件名判断模型的量化、多模态、草案加速能力。发现非本 API 的占用时只报告，不杀进程。",
+    "detail": "docs/DETAIL.md"
+  }
+}

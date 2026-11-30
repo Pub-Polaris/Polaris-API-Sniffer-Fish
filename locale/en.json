@@ -1,0 +1,7 @@
+{
+  "meta": {
+    "title": "Polaris API sniffer",
+    "description": "Reports whether the Unsloth Studio model API is up, which model is mounted, and whether each model snapshot is quantized, multimodal, or has a draft-acceleration head. Foreign occupancy is reported, never killed.",
+    "detail": "docs/DETAIL.md"
+  }
+}
